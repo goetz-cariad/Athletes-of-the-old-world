@@ -1,0 +1,795 @@
+id,id_original,Name,Status,Place_id
+0,1,Great Amphiaraia,1,613
+1,2,Amphiaraia and Rhomaia,,613
+2,3,Eleusinia,,614
+3,5,Olympia,,76
+4,11,Pythia,,75
+5,19,Chrysanthina,,81
+6,25,Koina Asias,,8
+7,27,Hadrianeia,,315
+8,31,Nemea,,154
+9,33,Aktia,,607
+10,35,Hadrianeia,,291
+11,37,,,556
+12,39,Capitolia,11,151
+13,41,Sebasta,,437
+14,43,Panathenaia,,291
+15,47,,,606
+16,51,,,34
+17,55,Rhomaia Sebasta,,316
+18,57,Asklepieia ta Megala,,571
+19,59,,,85
+20,61,Basileia,,593
+21,65,,,597
+22,73,Antoninianos Heleios Leontios Isantonianos agon,1583,595
+23,77,hieros ephebikos isantonineios phil agon,3,594
+24,79,hieros eiselastikos oikoumenikos periporphyros isolympios,,576
+25,81,Antinoeios Hadrianeios Philadelphios Agon,,592
+26,83,Kaisareia Isthmia,,570
+27,87,apo synodou,,591
+28,89,Kaisareia,,590
+29,91,Agrippeia,,571
+30,93,Apollonia,,589
+31,95,Doreia,,588
+32,97,Kaisareia,,611
+33,99,Herakleia,,276
+34,101,Dionysia,,587
+35,103,Kaisareia,,81
+36,105,Kaisareia,,586
+37,109,Ourania,,556
+38,111,Eurykleia,,556
+39,115,Eukratous agon,,73
+40,117,Kommodeios,,73
+41,119,Hadrianeia,,73
+42,121,Olympia,,24
+43,125,Ephesea,,315
+44,129,Olympia,,315
+45,131,Balbillea,,315
+46,133,Panhellenia,,291
+47,135,Artemisia,,315
+48,139,Deia Sebasta,,561
+49,143,Hadriana Olympia,,545
+50,145,Didymeia,,572
+51,147,Apollonia Pythia,,386
+52,149,Traianeia,,316
+53,153,Korea,,81
+54,155,Lakedaimona,7,564
+55,157,Mantineia,7,606
+56,161,Olympia,,291
+57,163,ex Argous aspis,,154
+58,165,Koinon Asias,,14
+59,167,Asklepeia,,316
+60,169,Olympia,,575
+61,171,Sebasteia,,291
+62,173,Eleutheria,,79
+63,175,Sebasta Rhomaia ta tithemena hupo tou koinoi tes Asias,,316
+64,177,ho tithemenos agon hupo ton apo tes oikoumenes hieronikon kai stefaniton,,8
+65,181,Halieia,,583
+66,193,Rhomaia,,571
+67,197,Isthmia,,291
+68,199,Isthmia,,563
+69,203,Olympia,,8
+70,207,Isthmia,,615
+71,209,Isthmia,,31
+72,213,Koina Asias,,545
+73,215,Unknown festival,,594
+74,223,,,569
+75,225,,,575
+76,227,Kaisareia,,560
+77,229,Hekatesia,,559
+78,231,Theogamia,,223
+79,233,Klaria,,558
+80,235,Archegesia,,611
+81,237,Eleusinia ta kai Kaisarea,,571
+82,239,Kaisareia,,571
+83,241,Apollonieia,,589
+84,243,Pentaeterikos,3,120
+85,245,Koinon Asias,,316
+86,247,Koinon Syrias Kilikias Phoineikes,,73
+87,253,Koinon Asias,,315
+88,255,Koina Asias Balbillea,,545
+89,257,Koinon Galatias,,8
+90,259,Koinon Lykias,,602
+91,261,Koinon Asias,,81
+92,262,Asklepia,,557
+93,263,koinon Asias,,8
+94,264,Leonideia,,556
+95,266,Eusebeia,,29
+96,267,Olympia Asklepeia Komodeia,,316
+97,268,Severeia Philadelphia,,489
+98,269,Tyrimneia,,26
+99,270,Aktia,,385
+100,271,,,612
+101,272,,,36
+102,273,Koinon Asias kai ton Eukratous,,8
+103,274,Koinon Asias,,545
+104,275,,,315
+105,276,,,545
+106,277,,,316
+107,278,Hadrianeia,,8
+108,280,Hadrianeia,,545
+109,282,,,549
+110,283,,,73
+111,284,Olympia,,545
+112,285,Olympia,,14
+113,286,Asklepieia,,8
+114,287,Sipyleia,,545
+115,289,koinon Bithynias,,8
+116,290,Rhomaia,,8
+117,291,Hadrianeia Olympeia,,8
+118,292,Panathenaia ta megala,,291
+119,293,Kaisareia,,218
+120,294,Aktia,,8
+121,295,,,24
+122,296,,,81
+123,297,,,557
+124,298,ton Eukratous,,73
+125,299,,,386
+126,300,Artemisia Sebasta,,547
+127,301,,,29
+128,302,Pythia,,543
+129,304,,,291
+130,305,,,615
+131,307,Hekatomboia,,154
+132,308,,,536
+133,309,Iolaia,,272
+134,310,Helloteia,,570
+135,311,,,154
+136,312,,,535
+137,313,Lykaia,,447
+138,314,,,524
+139,315,,,614
+140,318,,,447
+141,319,,,272
+142,320,,,292
+143,321,,,540
+144,322,,,534
+145,324,agon Alkathoou,,534
+146,325,Pythia,,8
+147,327,Pauleia Smintheia,12,533
+148,328,Epinikia,,151
+149,331,Herakleia,,272
+150,332,Trophoneia,,528
+151,333,Haleia,,527
+152,334,Rhomaia,,545
+153,335,Asklepeia Pythia,,561
+154,336,Pythia,,526
+155,337,Olympia,,555
+156,338,Sebereia,,525
+157,340,Olympia,,427
+158,342,Amphiaraia,,613
+159,343,Epheseia,,315
+160,344,Alexandreia Pythia,,55
+161,345,Asklepeia Sotereia,,55
+162,346,Pythia,,572
+163,347,Pythia,,45
+164,348,Koina Asias,,527
+165,349,Haleia,,583
+166,350,Soteria,,75
+167,351,Pythia,,514
+168,352,Pythia,,316
+169,353,Pythia,,603
+170,354,Athenas Promachou,,151
+171,356,Koina Asias,,315
+172,357,Koina Asias,,316
+173,358,,,572
+174,359,Eleusinia,,291
+175,360,Kaisarea,,556
+176,361,,,583
+177,362,Aleaia,,8
+178,363,Lykaia,,8
+179,364,Hekotonboia,,8
+180,365,Basileia,,8
+181,368,Heraia,,154
+182,369,Eleusinia,,8
+183,370,Ptolemaia,,291
+184,371,Amphiaraia ta megala,,8
+185,372,Eleutheria,,8
+186,373,Thermika,,8
+187,375,Pythia,,615
+188,376,Soteria,,8
+189,377,Antigoneia,,8
+190,379,Leukophryneia,,510
+191,380,Asklepieia,,571
+192,381,Dioskouria,,8
+193,382,Tlapolemeia,,8
+194,383,Poseidania,,8
+195,384,Halieia ta megala,,8
+196,385,Halieia ta mikra,,8
+197,386,Epheseia ta megala,,315
+198,387,Panathenaia,,509
+199,388,Herakleia,,316
+200,389,Smintheia,,508
+201,390,theia Panapolonieia,,315
+202,391,Alexandreia,,545
+203,393,Hyakintrophia,,588
+204,394,Theophaneia,,218
+205,395,Dieia,,24
+206,396,Koinon Syrias,,8
+207,397,Koinon Kappadokias,,8
+208,398,Koinon Lykias,,8
+209,399,Leukophryenea,12,8
+210,402,Koinon Asias,,436
+211,403,Koinon Bithynias,,489
+212,405,Kaisareia,,570
+213,406,,,586
+214,408,,,507
+215,409,Panathenaia,,479
+216,410,,,204
+217,411,,,565
+218,412,,,381
+219,413,Pythia,,381
+220,415,,,584
+221,416,,,506
+222,418,Minyeia,,502
+223,419,Basileia,,501
+224,420,Protesilia,,500
+225,421,Hekatomboia,,8
+226,422,,,530
+227,423,Lenaia,,291
+228,425,Basileia,,120
+229,426,Helieia,,8
+230,427,Naa,,8
+231,428,Rhieia,,8
+232,431,,,436
+233,432,Koina Kretes,,431
+234,435,unknown,,85
+235,438,Rhomaia,,152
+236,439,Naa,,492
+237,440,Nymphaia,,491
+238,441,Nymphaia,,8
+239,442,Megala Asklepeia,,490
+240,443,Augousteia Pythaia,,489
+241,444,Megala Sebasteia Mouseia,,256
+242,445,Megala Capitolia,,151
+243,446,Herakleia epinikia,,8
+244,448,,,120
+245,449,koinon Syrias,,73
+246,450,koinon Kilikias,,575
+247,451,Kyzikon Olympia,,8
+248,453,Panhellenia,,8
+249,456,Artemisia,83,8
+250,457,Diphileia Traianeia,,8
+251,458,Augousteia,,8
+252,459,Olympia Asklepeia,83,8
+253,462,Olympia Asklepeia Komodeia Sebasta koina Asias,983,316
+254,463,Eukratia,,73
+255,465,Kaisareia,,563
+256,467,,,248
+257,468,,,26
+258,469,,,553
+259,470,Koinon Pontou,,483
+260,471,Koinon Makedonias,,34
+261,472,,,489
+262,473,Chilietes,,151
+263,474,Olympia,,557
+264,475,Olympia,,482
+265,476,Pythia,,481
+266,477,Kentreiseia,,481
+267,478,Sebasta,,54
+268,479,Severeia,,72
+269,480,Koinon Bithynias,,549
+270,481,Severeia,,489
+271,482,Pythia,,386
+272,483,Aktia,,480
+273,484,Sebasmeia,,569
+274,485,Periporphyros,,576
+275,486,Attalea Capitolia,,591
+276,487,Komodeia Olympia,,545
+277,489,Haleia,,8
+278,490,Smyrnaia,,8
+279,491,Nemea,,610
+280,492,koinon Hellenon,,8
+281,493,Koinon Kreton,,431
+282,494,Aktia ta Megala,,8
+283,495,,,603
+284,496,Koinon Magneton,,479
+285,497,Lebadea,,152
+286,498,Kaisareia,,258
+287,499,Koinon Thessalon,,204
+288,501,Tiberia,,8
+289,502,Aphrodisia,10,588
+290,503,Apollonia,,576
+291,504,Kaisareia,,73
+292,505,Letoia Kaisareia,11,478
+293,506,Aphrodisia,10,591
+294,507,,,477
+295,508,Ptolemeia,,315
+296,509,Eumeneia,,315
+297,510,Koina Asias,,561
+298,511,Epineikia,,315
+299,513,Pythia,,24
+300,514,Mariana Isthmia,,315
+301,515,Megala Pythia,,315
+302,516,Artemisia,,567
+303,517,Megala Pythia Marianeia,,315
+304,518,Mariana,,315
+305,520,Hadrianeia,,151
+306,521,Traianeia Asklepeia Komodeia,,8
+307,522,Pythia,,467
+308,523,Hadrianeia,,592
+309,525,Pythia,,455
+310,527,,,218
+311,528,Megala Kroneia,,460
+312,529,Eleutheria,,204
+313,530,Sulleia,,470
+314,531,Hemerasia,,444
+315,532,Leukiou Mommiou Mommieia,,8
+316,533,Artemidos,,138
+317,534,Italika Romaia Sebasta,10,437
+318,535,ta,,502
+319,536,Naia,,492
+320,537,Letoia Traianeia Hadrianeia Antoneia,,8
+321,538,Antipatreia,,254
+322,539,Kommodeia,,572
+323,540,Artemisia Kommodeia,,315
+324,541,Olympia,,428
+325,542,Herakleia,,480
+326,543,Hadrianeia,,427
+327,544,Kroneia,,460
+328,545,Nemea,,8
+329,546,Hermaia,,407
+330,547,Rhomaia Letoia,,254
+331,548,Aionia,,151
+332,549,Lysimachea Tatianea,,591
+333,550,Aphrodeisieia Adonea,,591
+334,551,,,591
+335,552,Aphrodeisieia Philemonea,,591
+336,553,Aphrodeisiea Philemonea,,591
+337,554,Asklepeia,,55
+338,555,Hadrianeion Antinoeion,3,389
+339,556,Hadrianeion Herakleion,13,391
+340,557,,,388
+341,558,Augousteia Severeia,,549
+342,559,Augousteia,,489
+343,560,Koinon Asias,,527
+344,561,Aktia ta Megala,,385
+345,562,Aktia ta Megala Kaisarea,,385
+346,563,Apollonia,,386
+347,567,Klaudeia,,583
+348,568,Koinon Makedonias,,8
+349,569,Koinon Ionon,,8
+350,571,,,383
+351,572,,,467
+352,573,Kommodeios,,8
+353,576,ta Megala oikoumenika Aktia,,8
+354,577,Asklepeia,,557
+355,579,Aktia,,381
+356,581,Asklepia and Olympia,,557
+357,582,Apolloneia Asklepeia and Kaisarea,,557
+358,589,Olympia,,453
+359,941,,,426
+360,943,Asklepeia Komodeia,,316
+361,945,Capitolia,141183,594
+362,946,Capitolia,,8
+363,973,Olympia,,85
+364,977,Lykaia,,423
+365,985,Nemea,,311
+366,986,Basileia,,528
+367,987,Diogeneia,,291
+368,988,Greater Dionysia,,291
+369,1052,Amphiaraia Rhomaia,,277
+370,1054,Olympia,,307
+371,1055,Heraia,,311
+372,1059,Amphiaraia,,277
+373,1060,Delia Boiotia,,306
+374,1061,Amarieia,,470
+375,1062,Nikephoria,,316
+376,1063,Dorieia,,588
+377,1066,Ptolemaia,,8
+378,1083,Eumeneia,,8
+379,1085,Theadelpheia,,3
+380,1086,Hekatomboia,,311
+381,1087,Basileia,,34
+382,1088,Basileia,,3
+383,1089,Halieia,,304
+384,1090,Asklepieia,,303
+385,1110,Ptoia,,296
+386,1111,Ptoia Kaisareia,,296
+387,1115,Megala Ptoia kai Kaisareia,,296
+388,1116,Soteria,,296
+389,1129,Basileia/Trophoneia,,528
+390,1131,Trophonia,,528
+391,1132,Agrionia,,502
+392,1139,Charitesia,,502
+393,1140,Homoloia,,502
+394,1147,,,277
+395,1149,Amphiaraia kai Rhomaia,3,277
+396,1162,Amphiaraia kai Rhomaia,,277
+397,1163,Halia,,277
+398,1164,Sarapieia,,258
+399,1189,Rhomaia,,272
+400,1190,Agrionia,,272
+401,1191,Kommodeia Dionysia Herakleia,,272
+402,1192,Dionyseia Herakleia Antonineia,,272
+403,1193,Mouseia,,256
+404,1410,Megala Traianeia Hadrianeia Sebasteia Mouseia,,256
+405,1411,Dionysia Kaisareia Erotideia Rhomaia,,256
+406,1413,Erotideia kai Kaisareia Sebasteia Mouseia,,256
+407,1415,Erotideia kai Kaisareia/Mouseia kai Sebasteia Iulia,,256
+408,1416,Mouseia Sebasteia kai Erotideia Kaisareia,,256
+409,1417,Megala Kaisareia Sebasteia Mouseia,,256
+410,1418,,,256
+411,1423,Erotideia kai Kaisareia/Mouseia,,256
+412,1424,Kaisareia Erotideia Rhomaia,,256
+413,1442,Lykaia,,240
+414,1460,Aleaia,,239
+415,1478,Isthmia,,377
+416,1484,Antigoneia,,585
+417,1485,Ptolemaia,,3
+418,1488,Arsinoeia,,3
+419,1489,Ptolemaia,,551
+420,1490,Ptolemaia,,315
+421,1491,Seleukeia,,238
+422,1492,Laodikeia,,81
+423,1493,Dionysia kai Seleukeia,,608
+424,1494,Panathenaia kai Seleukeia,,238
+425,1495,Dionysia kai Antiocheia,,486
+426,1497,Eumeneia Soteria,,237
+427,1498,Eumeneia,,75
+428,1499,Attaleia,,75
+429,1500,Panathenaia kai Eumeneia,,81
+430,1501,Nikephoria kai Eumeneia,,81
+431,1502,Dionysia kai Attaleia,,486
+432,1503,Soteria kai Philetaireia,,486
+433,1504,Panathenaia kai Eumeneia,,236
+434,1505,Attaleia kai Eumeneia kai Nikephoria,,540
+435,1506,Demetrieia,,235
+436,1507,Demetrieia,,152
+437,1508,Demetrieia,,138
+438,1509,Demetrieia,,541
+439,1510,Dionysia in the City kai Demetrieia,,291
+440,1511,Alexandreia kai Dionysia,,304
+441,1527,Pythia,,534
+442,1528,Delia,,258
+443,1529,Rhomaia,,470
+444,1530,Alieia,,215
+445,1542,Asklepieia,,214
+446,1543,Rhomaia,,214
+447,1559,Ephesia ta megala,,315
+448,1560,Panathenaia,,213
+449,1561,Smintheia,,212
+450,1562,Hemerasia,,8
+451,1563,Theia Panapolloneia,,315
+452,1575,Stena,,204
+453,1576,,,443
+454,1578,,,194
+455,1579,Dramatic festival Part of Eleutheria,,204
+456,1580,,,188
+457,1584,Pythian,,75
+458,1585,Didymeia Kommodeia,,572
+459,1586,,,9
+460,1587,,,14
+461,1588,Asklepieia,,557
+462,1589,Rhomaia,,568
+463,1598,Erotideia kai Kaisareia kai Mouseia kai Sebasteia Julia,,256
+464,1599,Erotideia kai Rhomaia,,256
+465,1600,Pythia kai Rhomaia,,534
+466,1601,Dia kai Aianteia kai Rhomaia,,134
+467,1602,,,451
+468,1603,,,548
+469,1604,,,389
+470,1605,,,55
+471,1606,,,497
+472,1607,,,128
+473,1608,,,147
+474,1609,Kaisarea,,127
+475,1610,,,126
+476,1611,,,125
+477,1612,,,124
+478,1613,,,44
+479,1615,,,123
+480,1616,,,400
+481,1617,,,122
+482,1618,,,121
+483,1619,,,568
+484,1620,Hadrianeia Olympia,,545
+485,1621,Antonineia Pythia,,151
+486,1622,Dionysia Herakleia Antonineia,,272
+487,1623,Antonineia,,489
+488,1624,Antonineia,,54
+489,1625,Antonineia,,24
+490,1679,Eleutheria,,344
+491,1680,Panathenaia,,110
+492,1683,Unknown,,115
+493,1684,,,112
+494,1685,Rhomaia,,254
+495,1686,Amphiareia,,113
+496,1688,Italika Rhomaia Sebasta,,109
+497,1723,Poseidania kai Rhomaia,,108
+498,1724,,,107
+499,1725,Olympia,,266
+500,1726,Pythia,,266
+501,1727,Balbilleia,,315
+502,1728,Pythia,,223
+503,1729,Pythia,,209
+504,1730,Capitolia,,591
+505,1731,Sebasta,,8
+506,1732,Isaktia,,245
+507,1733,Aktia ta Megala Augousteia,,385
+508,1734,Kaisareia,,615
+509,1736,,,599
+510,1737,Erotideia,,8
+511,1739,Balbillea,,8
+512,1741,Asklepeia,,607
+513,1742,Smintheia,,100
+514,1743,Hadrianeia,,100
+515,1744,Nea Sebasta,,8
+516,1745,,,270
+517,1746,Capitolia,,596
+518,1747,Severeia,,8
+519,1748,Herakleia Kommodeia,,480
+520,1749,Kommodeia,10,575
+521,1750,Antonineia,,387
+522,1751,Sebasmia Nemea,,8
+523,1752,,,99
+524,1754,,,576
+525,1755,,,98
+526,1757,,,153
+527,1758,,,152
+528,1759,,,97
+529,1760,,,96
+530,1761,,,95
+531,1763,,,94
+532,1764,,,430
+533,1765,,,471
+534,1766,,,555
+535,1768,Aktia,,455
+536,1769,Aktia,,569
+537,1770,Aktia,,96
+538,1771,Pythia,,387
+539,1772,Koinon Kappadokias,,456
+540,1773,Augousteia,,266
+541,1774,Koina Asias,,266
+542,1775,Deia Haleia,,527
+543,1777,Amphiaraia,,8
+544,1778,,,266
+545,1779,Koriasia,,201
+546,1781,Epinikeia,,8
+547,1783,,,93
+548,1785,Livia,,556
+549,2358,,,91
+550,2359,,,90
+551,2360,,,89
+552,2361,Halieia,,215
+553,2363,Aktia,,102
+554,2364,,,391
+555,2370,,,215
+556,2372,,,607
+557,2373,,,479
+558,2374,,,563
+559,2375,,,570
+560,2376,Isthmia,,154
+561,2377,,,360
+562,2378,,,589
+563,2379,,,132
+564,2380,,,481
+565,2381,,,3
+566,2382,,,437
+567,2383,,,385
+568,2384,,,86
+569,3299,,,225
+570,3301,Asklepeia Sotereia Antonineia,,55
+571,3302,,,19
+572,3306,Koinon Lykias,,426
+573,3307,Koinon Syrias,,84
+574,3308,Koinon Kappadokias,,468
+575,3309,,,79
+576,3310,,,209
+577,3311,Euaresteia,,458
+578,3312,Meleagreia,,458
+579,3328,,,8
+580,3336,,,453
+581,3337,Aktia,,19
+582,3338,Koina Asias,,81
+583,3339,Isthmia,,570
+584,3340,,,458
+585,3341,,,80
+586,3344,,,468
+587,3345,Kommodeia,,489
+588,3346,Augousteia,,316
+589,3347,Eusebeia,,437
+590,3348,,,217
+591,3349,Ludi Triumphales,,151
+592,3350,,,76
+593,3351,,,75
+594,3352,,,151
+595,3353,,,74
+596,3355,,,427
+597,3356,,,187
+598,3357,,,72
+599,3358,,,100
+600,3360,,,387
+601,3361,Aktia,,437
+602,3362,,,354
+603,3364,,,70
+604,3367,,,31
+605,3368,,,68
+606,3369,,,287
+607,3370,,,67
+608,3371,,,66
+609,3372,,,65
+610,3373,,,64
+611,3374,,,63
+612,3375,,,62
+613,3376,,,61
+614,3377,,,60
+615,3378,,,527
+616,3379,,,59
+617,3381,Koinon Galatias,,56
+618,3382,Koinon Galatias,,55
+619,3384,,,37
+620,3385,Koina Asias,,24
+621,3386,Koina Asias,,455
+622,3387,Koina Asias,,26
+623,3388,Hadrianeia Olympia,,315
+624,3389,Olympia,,37
+625,3390,Asklepeia,,72
+626,3391,,,54
+627,3394,Pythia,,528
+628,3396,Koina Arkadon,,606
+629,3398,Sebasteios,,3
+630,3399,Seleukios,,3
+631,3400,Hadrianeios Philadelpheios,,3
+632,3402,Traianeia Diphileia,,316
+633,3403,Sebasta,,3
+634,3404,Hadrianeia Kommodeia,,315
+635,3405,Apollonia Pythia,,455
+636,3406,Koinon Pontou,13,50
+637,3407,Eukratous,,8
+638,3408,Severeia Perasia,,62
+639,3409,Mystikon,,467
+640,3410,Koina Bithynias,,72
+641,3411,Antonineia,,53
+642,3412,Hadriana Olympia,,14
+643,3413,Pythia,,288
+644,3414,Olympia,,316
+645,3415,Kommodeios,,53
+646,3416,Asklepeia Sotereia Pythia,,55
+647,3417,Alexandreia Pythia,,481
+648,3418,Severeia,,52
+649,3419,Pythia,,607
+650,3420,Pythia,,388
+651,3421,Pythia,,212
+652,3422,Asklepieia Olympia,,557
+653,3423,Herakleia Olympia,,272
+654,3424,Trophoneia Olympia,,528
+655,3425,Philippia Aktia,,8
+656,3426,Hadriana Olympia,,61
+657,3427,Aktia,,50
+658,3428,Gordianeia Antoneia,,467
+659,3429,Apolloneia,,8
+660,3431,Klaudiea,,71
+661,3432,Ammonea,,553
+662,3433,Aphrodisea Adonea,,8
+663,3434,,,48
+664,3435,Hadrianeia,,14
+665,3436,Kommodeia,,468
+666,3437,Kommodeia,,14
+667,3438,Ludi pro valetudine Caesaris,,151
+668,4490,Sebasta Olympia,,316
+669,4700,Hadrianeia Olympia Koinon Asias,,14
+670,4701,Deia Kommodeia,,46
+671,4702,Ephesea,,8
+672,4703,Hadrianeia Kommodeia,,8
+673,4715,Koina Bithynias,,489
+674,4716,Mystikos,,467
+675,4717,Olympia Asklepeia,,316
+676,4718,Apolloneia,,455
+677,4719,Eleusinia,,430
+678,4720,Olympia Kommodeia,,556
+679,4721,Sebasta,,154
+680,4722,Severeia Koina Asias,,81
+681,4723,Apolloneia Pythia,,8
+682,4724,Kommodeia,,45
+683,4726,Persephassia,,14
+684,4727,Paneia,,44
+685,4728,Eukratia,,43
+686,4729,Hadrianeia Olympia,,42
+687,4730,Olympia,,583
+688,4731,Perikleion,,583
+689,4732,Soteria Capitolia,,387
+690,4733,Hadriania Olympia,,18
+691,4734,Kommodeia,,18
+692,4735,Apolloneia Pythia,,455
+693,4736,Asklepieia,,55
+694,4737,Koinon Kappadokon,,53
+695,4738,Alexandreia Olympia,,482
+696,4739,Hieros Kore,,14
+697,4740,Pythia,,41
+698,4741,Pythia,,187
+699,4742,,,40
+700,4743,Athena Promachos,,151
+701,4746,Dioskouria,,39
+702,4747,Gordianeia,,591
+703,4749,Heraia,,574
+704,4750,Hyakinthia,,556
+705,4751,Letoia Pythia,,400
+706,4752,Leukophryneia,,38
+707,4753,Olympia,,26
+708,4755,Olympia,,38
+709,4757,Olympia Hadriana,,545
+710,4758,Olympia,,455
+711,4759,Panionia,,572
+712,4761,Pythia,,591
+713,4766,Cornelia,,36
+714,4768,Eurykleia,,36
+715,4769,Kaisareia,,36
+716,4771,Cornelia,,8
+717,4777,Kendreisia,,8
+718,4778,Koinon Bithynias,,72
+719,4779,Dieia,,266
+720,4785,Panathenaia,,8
+721,4786,,,571
+722,4787,Sebasta Asklepieia,,571
+723,4788,,,35
+724,4789,Klaudieia,,571
+725,4790,Sebasta Didymeia,,572
+726,4791,,,33
+727,4792,,,482
+728,4793,Balbilleia,,545
+729,4794,Balbilleia,,316
+730,4795,Koina Asias,,32
+731,4796,Leukophryneia,,616
+732,4797,Nemeseia,,545
+733,4801,,,30
+734,4803,Barbillea,,8
+735,4806,,,28
+736,4807,Augousteia Pythia,,26
+737,4808,,,27
+738,4809,Augousteia,,26
+739,4810,Hadrianeia,,26
+740,4811,,,18
+741,4812,Aktia,,25
+742,4813,Asklepieia,,41
+743,4814,Kommodeia,,569
+744,4815,Sebasmia,,569
+745,4816,Severeia,,24
+746,4820,Kendreisia Pythia,,8
+747,4822,Kendreisia Pythia,,23
+748,4823,,,21
+749,4825,,,53
+750,4827,Kaisareia,,12
+751,4828,Poseidonia,,12
+752,4830,Koinon Kreton,,578
+753,4832,,,46
+754,4833,Kaisareia,,20
+755,4834,Phersephassia,,14
+756,4835,Koinon Kreton,,346
+757,4844,Koina,,315
+758,4853,Koinon,,17
+759,4880,Isthmia,,8
+760,4881,Peiraia,,16
+761,4882,Rhomaia,,572
+762,4883,Heraia,,8
+763,4884,Athenaia,,404
+764,4885,Rhomaia,,315
+765,4887,Halieia,,8
+766,4888,Didymeia,,13
+767,4889,Didymeia,,8
+768,4894,Paneia,,8
+769,4898,Herakleia,,8
+770,4902,Kaisarea,,15
+771,4904,Hadrianeia,,18
+772,4909,Olympia,,9
+773,4910,Olympia,,3
+774,4913,Lykia,,8
+775,4943,,,450
+776,4947,Theseia,,450
+777,4948,Delia,,450
+778,4949,Rhomaia,,450
+779,4950,Apollonia,,450
+780,4951,Athenaia,,450
+781,4952,Sylleia,,291
+782,4953,Antigoneia,,615
+783,4954,Soteria,,615
+784,4955,Thermika,,1
+785,4956,Amphiaraia ta megala,,613
+786,4957,Philadelpheia,,450
+787,4958,Homoloia,,8
+788,4959,Erotideia,,256
+789,4960,Herophaneia,,8
+790,4961,,,138
+791,4962,Greater Theseia,,291
+792,4963,Greater Erethimia,,583
+793,4964,Capitolia,,151

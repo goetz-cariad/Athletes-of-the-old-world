@@ -1,0 +1,156 @@
+id,id_original,Category_Name,Name
+0,3,pentathlon,javelin throw
+1,5,literature/oratory,poiesis prosodion
+2,7,music,auloidia
+3,13,running,dolichos
+4,29,combat sports,pankration
+5,43,running,diaulos
+6,49,pentathlon,pentathlon
+7,61,music,kitharoidia
+8,73,combat sports,pale
+9,89,music,aulesis
+10,99,literature/oratory,poiesis
+11,179,chariot,harma enoplion
+12,183,music,aulesis pythaulesis
+13,199,combat sports,
+14,218,chariot,synoris teleia
+15,219,chariot,synoris polike
+16,221,riding,polemisterion hippikon
+17,224,chariot,epibaterion
+18,227,running,hoplites dromos
+19,228,riding,
+20,232,chariot,tethrippon
+21,248,riding,hippos teleios
+22,249,music,salpisma
+23,256,running,lampas
+24,263,chariot,
+25,264,chariot,harma polikon
+26,265,riding,keles
+27,270,literature/oratory,poiesis poesia latina
+28,271,running,stadion
+29,277,music,dia panton
+30,288,chariot,enoplion
+31,289,other,symblema
+32,293,riding,hippos
+33,297,running,dromos
+34,299,chariot,synoris
+35,311,running,
+36,314,chariot,harma teleion
+37,318,artistic,agalmatopoiesis
+38,320,theatre,pantomimos orchestes
+39,338,chariot,harma
+40,401,chariot,apene
+41,402,riding,kalpes dromos
+42,1037,literature/oratory,poiesis poesia graeca
+43,1038,chariot,agitator
+44,1096,running,hippios
+45,1097,running,stadion euangelia Rhomaion nikes
+46,1139,riding,hippos lampros
+47,1140,riding,aboloi stadion
+48,1141,literature/oratory,enkomion eis to theon katalogaden
+49,1143,music,rhapsoidia
+50,1189,other,keryxis
+51,1193,music,aulesis kyklikos
+52,1204,literature/oratory,enkomion logikon
+53,1206,theatre,hypokrisis tragoidos
+54,1251,combat sports,hoplite
+55,1252,chariot,apobates
+56,1253,chariot,zeugos en toi stadioi
+57,1262,music,aude
+58,1296,theatre,poiesis satyron
+59,1332,literature/oratory,sophisteia
+60,1333,music,
+61,1335,literature/oratory,enkomion epikon
+62,1436,theatre,poesis kaines komoidia
+63,1440,literature/oratory,enkomion katalogaden
+64,1451,theatre,poesis kaines tragoidias
+65,1455,theatre,poesis tragoidion
+66,1456,theatre,poesis komoidias
+67,1508,theatre,pantomimos hypokrisis tragikes enrythomou kineseos
+68,1515,theatre,hypokrisis palaias tragoidia
+69,1516,theatre,hypokrisis palaias komoidia
+70,1702,literature/oratory,poiesis eis mousas
+71,1705,literature/oratory,enkomion enkomiographos eis Messaleinon
+72,1706,literature/oratory,enkomion enkomiographos eis Sebasten Ioulian Mnemosunen
+73,1707,literature/oratory,enkomion enkomiographos eis Tauron
+74,1712,theatre,hypokrisis kaines tragoidia
+75,1714,theatre,hypokrisis tragoidos palaias tragoidias
+76,1716,literature/oratory,enkomion eis tous autokratoras
+77,1718,theatre,hypokrisis komoidos palaias komoidias
+78,1721,literature/oratory,enkomion enkomiographos eis Erota kai Romaious
+79,1744,theatre,satyros satyrographos
+80,1745,music,kitharisis
+81,1750,literature/oratory,enkomion eis mousas
+82,1752,literature/oratory,poiesis eis autokratoras
+83,1753,literature/oratory,poiesis choron
+84,1814,pentathlon,
+85,1820,other,taurotheria
+86,1858,music,keras
+87,1861,riding,keles polikos
+88,1862,riding,keles teleios
+89,1866,riding,aphippolampas
+90,1867,riding,aphippodroma
+91,1870,running,tristadios
+92,1871,military,prosdrome hippeon
+93,1872,military,prosdrome pezon
+94,1874,riding,teleia
+95,1876,theatre,kataloge palaia
+96,1878,theatre,hypokrisis neas tragoidias
+97,1879,theatre,hypokrisis
+98,1880,theatre,hypokrisis komoidos
+99,1881,theatre,poesis neas komoidias
+100,1882,theatre,kataloge nea
+101,1883,military,prosdrome synoridi
+102,1885,military,skopos pezon
+103,1886,military,toxike
+104,1887,military,skopo hippeon
+105,1890,literature/oratory,epigram
+106,1891,chariot,synoris apobates
+107,1892,theatre,
+108,1924,riding,zeugos diaulos
+109,1987,literature/oratory,rhetorike techne
+110,1992,riding,keles hippos
+111,1997,choral,choros choraules
+112,1998,choral,choregia
+113,2000,choral,choros politikos
+114,2001,choral,dithyrambos
+115,2002,literature/oratory,enkomion
+116,2003,literature/oratory,poiesis epikos
+117,2004,literature/oratory,epinikia
+118,2006,literature/oratory,poiesis epon
+119,2010,choral,choros hegemon
+120,2011,theatre,hypokrisis kaines komoidia
+121,2012,riding,polemisterion
+122,2013,pentathlon,diskobolia
+123,2014,running,hoplites dromos apo tou tropaiou
+124,2015,running,hoplites dromos meta tes aspidos
+125,2016,running,lampas apo protes
+126,2017,running,stadion thygateras bouleuton
+127,2018,running,hippios dromos
+128,2019,running,hippios dolichos
+129,2020,pentathlon,pentathlon trias
+130,2021,pentathlon,akontisis
+131,2022,chariot,tethrippon teleion
+132,2023,chariot,tethrippon polikon
+133,2026,artistic,zographia
+134,2029,theatre,poesis palaias komoidia
+135,2188,combat sports,pugme
+136,2195,running,hoplitis
+137,2198,pentathlete,pentathlon
+138,2199,,
+139,2212,literature,enkomion
+140,2213,literature,poiesis
+141,2233,other,philoponia
+142,2234,running,lampas pros bomon
+143,2235,running,lampas apo bomou
+144,2236,running,lampas epi bomon
+145,2237,riding,hippos polikos
+146,2238,other,eutaxia
+147,2240,chariot,polikos
+148,,artistic,
+149,,choral,
+150,,literature,
+151,,literature/oratory,
+152,,other,
+153,,pentathlete,
+154,,military,
