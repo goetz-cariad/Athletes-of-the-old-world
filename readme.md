@@ -1,0 +1,133 @@
+# Athletes of the Old World - an Udacity Data Science project
+
+As part of my journey through the [Udacity Data Scientist Nanodegree](https://www.udacity.com/course/data-scientist-nanodegree--nd025), I was challenged to select and analyze one dataset out of a catlogue of different topics. Being fascinated by the ancient world —especially the Roman Empire— I was excited when I discovered the *Athletic Festivals* dataset within the [Project Mercury](https://projectmercury.eu/datasets/) collection. This dataset originates from the [Connected Contests Project](https://connectedcontests.org/), which explores athletic competitions in antiquity.
+
+## My Goals
+
+For this project, I set myself two guiding questions:
+
+1. **Who was the most “famous” athlete of the ancient world?**  
+2. **Can we predict popular sports by region using basic machine‑learning techniques?**
+
+Before diving into analysis, however, the first major challenge was cleaning and restructuring the data.
+
+---
+
+## Exploring the Dataset
+
+The dataset is split across five CSV files, all downloaded automatically if not present in the working directory. While that part was easy, the real work started when I began exploring the content. I quickly noticed several data-quality issues:
+
+- Missing or inconsistent references between tables  
+- Duplicates  
+- Typos  
+- Multiple spellings or counts for identical entries  
+- Ambiguous or incomplete relationships between athletes and contests  
+
+Another interesting observation: although the project is often associated with the Roman Empire, **the data actually focuses on Ancient Greek athletes and competitions**, albeit from roughly the same time periods. This is an important detail for interpreting the results.
+
+This can also be seen in on the website of the **Connected Contests** project:  
+https://connectedcontests.org/database/persons/
+
+![Heritage distribution in the Mediterranean](heritage.png)
+
+This map highlights how widely distributed the athletes in the dataset were across the Mediterranean world, spanning regions such as Lydia, Ionia, Egypt, Italy, the Peloponnese, and beyond.  
+It also illustrates the strong concentration of athletic heritage in the Aegean basin — consistent with the historical prominence of Ancient Greek athletic culture.
+
+---
+
+## Data Cleaning
+
+Data cleaning formed the largest part of the project. To straighten out the inconsistencies, I introduced a **new unique identifier** for each dataframe and used it to re-establish proper relationships across tables.
+
+I also created a visualization to illustrate the relationships between persons, contests, locations, and disciplines:
+
+<p align="center">
+  <img src="df_relationships.png" alt="Data relationships" width="60%">
+</p>
+
+
+Unfortunately, the link between persons and contests could **not** be reliably recovered due to ambiguous or missing information—an important limitation of the dataset.
+
+---
+
+## Identifying the Most Successful Athlete
+
+To answer my first research question, I wrote a function that compiles a full description of any athlete in the dataset. Using this, I retrieved details of the athlete with the highest number of recorded victories. Their profile appears at the end of this article.
+
+---
+
+## Predicting Popular Sports by Region
+
+For my second goal, I explored whether regional preference influenced athletic specialization.
+
+I used a **Scikit‑learn decision tree classifier** combined with a `LabelEncoder` to handle the many categorical (string-based) features.
+
+The results were surprisingly promising:
+
+- **Sports category prediction:** ~35% accuracy (across 15 categories)  
+- **Sports discipline prediction:** ~32% accuracy (across 138 disciplines!)
+
+These values may not sound high at first glance, but considering the large number of possible classes, the model clearly found meaningful patterns. It suggests that **regions had distinct athletic traditions and preferences**.
+
+I also experimented with adding the athletes’ time periods as features, but the model’s accuracy barely changed—indicating that **regional sports preferences remained quite stable over time**.
+
+---
+
+## Featured Athlete: Marcus Aurelius Demostratos Damas
+
+Among all individuals restored and cleaned in the dataset, one athlete stands out above the rest:  
+**Marcus Aurelius Demostratos Damas** — a remarkably decorated competitor from antiquity.
+
+### 📜 Background
+
+Marcus Aurelius Demostratos Damas was active **sometime between 147 and 217 CE**.  
+He originated from **Sardis (Lydia)**, a prominent city in western Asia Minor.
+
+### 🏟️ Athletic Disciplines
+
+He competed in several combat-related sports, including:
+
+- **Pankration**  
+- **Unknown combat discipline** (record incomplete)  
+- **Pygme** (boxing)
+
+### 🏅 Competitions & Achievements
+
+Damas participated in **at least 49 recorded contests** across the ancient world.  
+What makes him exceptional is that he **won all 49** of the contests for which results are known — an extraordinary achievement indicating both dominance and fame.
+
+### 🎖️ Titles & Honors
+
+He held numerous prestigious titles that reflect high status in ancient athletic and civic life:
+
+- *Archiereus xystou*  
+- *Xystarches*  
+- *Periodonikes*  
+- *Paradoxos*  
+- *Piktis aleiptos*
+
+Additionally, he was awarded **honorary citizenship** in many cities across the Mediterranean world, highlighting his broad recognition:
+
+- Korinthos (Corinthia)  
+- Antinooupolis (Egypt)  
+- Delphi (Phokis)  
+- Neapolis (Italy)  
+- Kaisareia Tralleis (Caria)  
+- Elis (Elis)  
+- Miletos (Ionia)  
+- Athens (Attica)  
+- Alexandria (Egypt)  
+- Smyrna (Ionia)  
+- Nikomedeia (Bithynia)  
+- Sparta (Lakonia)  
+- Sardis (Lydia)  
+- Pergamon (Mysia)  
+- Ephesos (Ionia)  
+- Argos (Argeia)
+
+Such a wide distribution of honorary citizenships strongly suggests that Damas was not only successful but also widely celebrated.
+
+### 🔗 More Information
+
+The full profile of Marcus Aurelius Demostratos Damas is available in the Connected Contests database:  
+https://connectedcontests.org/database/persons/213
