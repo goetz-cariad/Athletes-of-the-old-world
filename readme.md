@@ -1,13 +1,14 @@
 # Athletes of the Old World - an Udacity Data Science project
 
-As part of my journey through the [Udacity Data Scientist Nanodegree](https://www.udacity.com/course/data-scientist-nanodegree--nd025), I was challenged to select and analyze one dataset out of a catlogue of different topics. Being fascinated by the ancient world —especially the Roman Empire— I was excited when I discovered the *Athletic Festivals* dataset within the [Project Mercury](https://projectmercury.eu/datasets/) collection. This dataset originates from the [Connected Contests Project](https://connectedcontests.org/), which explores athletic competitions in antiquity.
+As part of my journey through the [Udacity Data Scientist Nanodegree](https://www.udacity.com/course/data-scientist-nanodegree--nd025), I was challenged to select and analyze one dataset out of a catlogue of different topics. Being fascinated by the ancient world -especially the Roman Empire- I was excited when I discovered the *Athletic Festivals* dataset within the [Project Mercury](https://projectmercury.eu/datasets/) collection. This dataset originates from the [Connected Contests Project](https://connectedcontests.org/), which explores athletic competitions in antiquity.
 
 ## My Goals
 
-For this project, I set myself two guiding questions:
+For this project, I set myself three guiding questions:
 
-1. **Who was the most “famous” athlete of the ancient world?**  
-2. **Can we predict popular sports by region using basic machine‑learning techniques?**
+1. **Who was the most “famous” athlete of the ancient world?**
+2. **Was theren any "home advantage" for local athletes?**
+3. **Can we predict popular sports by region using basic machine‑learning techniques?**
 
 Before diving into analysis, however, the first major challenge was cleaning and restructuring the data.
 
@@ -56,9 +57,26 @@ To answer my first research question, I wrote a function that compiles a full de
 
 ---
 
+## Analyzing the success rate of local athletes
+
+My second question was if there was a significantly high number of local athletes winning the competition.  
+My motivation was that in antiquity, travel across the Mediterranean was difficult, expensive, and often dangerous. Many athletes would therefore have had far fewer opportunities to compete outside their home regions. In addition to logistical factors, familiarity with local training grounds, festivals, judges, and climate could also have influenced athletic success.
+
+I found that **14.7% of all recorded victories*** were achieved by athletes competing in their own home region.
+
+This value is remarkably high. It strongly suggests that:
+
+- Travel constraints limited participation in distant contests,  
+- Local festivals attracted strong regional participation and talent, and  
+- Home‑region familiarity provided a meaningful competitive edge.
+
+While not comparable to modern sports statistics (which involve far more structured and internationalized competition), it still provides valuable insight into how geography shaped ancient athletic success
+
+---
+
 ## Predicting Popular Sports by Region
 
-For my second goal, I explored whether regional preference influenced athletic specialization.
+For my third goal, I explored whether regional preference influenced athletic specialization.
 
 I used a **Scikit‑learn decision tree classifier** combined with a `LabelEncoder` to handle the many categorical (string-based) features.
 
@@ -87,9 +105,9 @@ He originated from **Sardis (Lydia)**, a prominent city in western Asia Minor.
 
 He competed in several combat-related sports, including:
 
-- **Pankration**  
-- **Unknown combat discipline** (record incomplete)  
+- **Pankration** (ancient mixed martial arts)  
 - **Pygme** (boxing)
+- **Unknown combat discipline** (record incomplete)  
 
 ### 🏅 Competitions & Achievements
 
