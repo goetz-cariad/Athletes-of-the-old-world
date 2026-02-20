@@ -17,10 +17,16 @@ The project follows the guiding questions:
 ## Getting started
 Prerequisites
 - Python >= 3.13.7
-- (Jupyter) notebook==7.4.7
-- pandas==2.2.3
-- numpy==2.1.2
-- scikit-learn==1.5.2
+- (Jupyter) notebook
+- pandas
+- numpy
+- scikit-learn
+- matplotlib
+- typing
+- pyvis
+- networkx
+- requests
+(exact versions to be found in requirements.txt)
 
 1. Clone the repo:
     ``` git clone <repository-url> ```
