@@ -89,12 +89,12 @@ While not comparable to modern sports statistics (which involve far more structu
 
 For my third goal, I explored whether regional preference influenced athletic specialization.
 
-I used a **Scikit‑learn decision tree classifier** combined with a `LabelEncoder` to handle the many categorical (string-based) features.
+For this I used a decision tree to predict the sports category and discipline based on the athletes hometown and home region.
 
-The results were surprisingly promising:
+The results were low but still promising:
 
-- **Sports category prediction:** ~35% accuracy (across 15 categories)  
-- **Sports discipline prediction:** ~32% accuracy (across 138 disciplines!)
+- **Sports category prediction:** ~32% accuracy (across 15 categories)  
+- **Sports discipline prediction:** ~16% accuracy (across 138 disciplines!)
 
 These values may not sound high at first glance, but considering the large number of possible classes, the model clearly found meaningful patterns. It suggests that **regions had distinct athletic traditions and preferences**.
 
@@ -107,8 +107,6 @@ This is expected here and points towards that regions were not completely distin
     <img src="./res/cat_accuracy.png" alt="Top categories in prediction accuracy" width="48%">
     <img src="./res/disc_accuracy.png" alt="Top disciplines in prediction accuracy" width="48%">
 </figure>
-
----
 
 ## Featured Athlete: Marcus Aurelius Demostratos Damas
 
